@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages serves this project from /Magnetic-mayhem-/ rather than the domain root.
+    base: '/Magnetic-mayhem-/',
     plugins: [
       react(),
       tailwindcss(),
