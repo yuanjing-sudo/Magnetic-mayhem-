@@ -35,8 +35,10 @@ jobs:
       - name: Build production game
         run: bun run build
 
-      - name: Configure GitHub Pages
+      - name: Enable and configure GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Upload complete production build
         uses: actions/upload-pages-artifact@v3
