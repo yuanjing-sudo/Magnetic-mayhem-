@@ -1,0 +1,6 @@
+{
+  "name": "Magnet Mayhem: Infinite Run",
+  "description": "Endless 3D magnetic survival runner where attraction is your greatest weapon and greatest danger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
